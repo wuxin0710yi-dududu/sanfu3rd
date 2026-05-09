@@ -7,7 +7,7 @@ export default defineConfig(({mode}) => {
   const env = loadEnv(mode, '.', '');
 
   return {
-    base: '/2versionsanfuuuu/',
+    base: '/sanfu3rd/',
 
     plugins: [react(), tailwindcss()],
 
